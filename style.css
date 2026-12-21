@@ -280,3 +280,22 @@ h2{max-width:22ch}
 .hero h1{max-width:min(920px,90vw);font-size:clamp(40px,5.8vw,84px)!important}
 .pagehero h1{max-width:min(980px,90vw);font-size:clamp(38px,5vw,72px)!important}
 @media(max-width:640px){.hero h1,.pagehero h1{font-size:clamp(30px,9vw,40px)!important;max-width:94vw}}
+
+/* v4 audit: contrast, hero hook, sticky contact */
+.sec-head h2 .script,.story h2 .script,.pagehero h1 .script,.inquire h2 .script,.ig h2 .script{color:#B9321F!important}
+.hero .archbg .s{color:rgba(7,39,30,.88)}
+.pagehero .archbg{color:rgba(7,39,30,.85)}
+.hero h1 .script{text-shadow:0 2px 26px rgba(7,39,30,.65)}
+.herohook{margin:22px 0 0}
+.herohook a{display:inline-block;background:#FF6B57;color:#07271E;font-family:var(--sans);font-weight:700;font-size:15px;letter-spacing:.02em;padding:13px 24px;border-radius:999px;text-decoration:none}
+.herorev{margin:20px auto 0;max-width:620px;font-size:16px;line-height:1.55;color:var(--cream);text-shadow:0 1px 14px rgba(7,39,30,.8)}
+.herorev a{color:#FFB3A3;font-weight:700;text-decoration:underline}
+.stickybar{position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:90;display:flex;gap:10px}
+.stickybar a{flex:1;text-align:center;font-family:var(--sans);font-weight:700;font-size:16px;padding:16px 10px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(7,39,30,.35)}
+.sb-call{background:#0C3B2E;color:#EFF7F2;border:1px solid rgba(239,247,242,.5)}
+.sb-msg{background:#FF6B57;color:#07271E}
+body{padding-bottom:86px}
+@media(min-width:900px){.stickybar{left:auto;right:26px;width:400px}}
+.hero .cta{margin-top:20px}
+.herorev{margin-left:0;text-align:left}
+@media(max-width:640px){.herohook a{font-size:14px;padding:12px 20px}}
