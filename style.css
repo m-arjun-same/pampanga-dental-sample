@@ -299,3 +299,22 @@ body{padding-bottom:86px}
 .hero .cta{margin-top:20px}
 .herorev{margin-left:0;text-align:left}
 @media(max-width:640px){.herohook a{font-size:14px;padding:12px 20px}}
+
+/* v5 mobile fit */
+@media(max-width:640px){
+ .eyebrow{letter-spacing:.22em;font-size:10px}
+ .hero{padding-bottom:118px}
+ .hero .archbg{width:44vw;right:-16vw;top:11vh;opacity:.24}
+ .pagehero .archbg{width:40vw;right:-14vw;top:13vh;opacity:.22}
+ .archcard{padding:88px 26px 40px}
+ .archcard .script{font-size:46px;padding-top:14px}
+ .meta-rows div{gap:16px}
+ .meta-rows span{min-width:0}
+ #menuBtn{padding:14px 4px 14px 14px;margin:-14px -4px -14px 0}
+ .chip{padding:15px 18px}
+ footer a{padding:11px 0}
+ .legal a{display:inline-block;padding:11px 2px}
+ .meta-rows a,.herorev a{display:inline-block;padding:6px 0}
+ .drag{touch-action:pan-y}
+ .row{gap:16px}
+}
